@@ -2,7 +2,7 @@
   <a href="https://henrythach.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/room-night.gif">
-      <img src="images/room-day.gif" width="556" alt="Henry Thach. A pixel-art room where Henry writes code, makes a coffee and swings a kettlebell.">
+      <img src="images/room-day.gif" width="556" alt="A pixel-art room where Henry writes code, makes a coffee and swings a kettlebell.">
     </picture>
   </a>
 </p>
